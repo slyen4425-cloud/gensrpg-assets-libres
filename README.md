@@ -19,6 +19,10 @@ La page met devant les créatures qui ont repos, marche et attaque. Pour en renv
 ## Montrer un personnage
 Dans `manifest.json`, un personnage avec `"publie": false` reste hors de la page. Mettre `true` pour l'afficher.
 
+## Compter les visites et les téléchargements
+Créer un compte sur <https://www.goatcounter.com>, puis écrire le code du site dans `compteur.json`
+(pour `https://moncode.goatcounter.com`, le code est `moncode`). Tant qu'il est vide, rien n'est envoyé.
+
 ## Comment ça marche
 Aucun média n'est rangé dans Git. `scripts/build.py` télécharge les fichiers listés dans `manifest.json`,
 vérifie taille et SHA-256, puis fabrique la page et un zip par créature.

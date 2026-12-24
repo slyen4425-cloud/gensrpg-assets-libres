@@ -1,5 +1,5 @@
 """Construit le site : télécharge les fichiers épinglés, vérifie, zippe, écrit la page."""
-import hashlib, html, io, json, pathlib, time, urllib.error, urllib.request, zipfile
+import hashlib, html, io, json, pathlib, re, time, urllib.error, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image, ImageSequence
@@ -16,8 +16,8 @@ def fetch(entry):
             with urllib.request.urlopen(entry["url"], timeout=180) as response:
                 data = response.read()
             break
-        except urllib.error.HTTPError as error:
-            if error.code not in (429, 500, 502, 503) or attempt == 4:
+        except OSError as error:  # coupure réseau ou limite du serveur
+            if getattr(error, "code", 429) not in (429, 500, 502, 503) or attempt == 4:
                 raise
             time.sleep(15 * (attempt + 1))
     if len(data) != entry["bytes"] or hashlib.sha256(data).hexdigest() != entry["sha256"]:
@@ -93,6 +93,9 @@ def main():
     link = don["lien"].strip()
     if link and not link.startswith("https://"):
         raise SystemExit("don.json : « lien » doit commencer par https://")
+    counter = json.loads((ROOT / "compteur.json").read_text(encoding="utf-8"))["code"].strip()
+    if counter and not re.fullmatch(r"[a-z0-9](?:[a-z0-9-]*[a-z0-9])?", counter):
+        raise SystemExit("compteur.json : « code » est le seul nom avant .goatcounter.com, en minuscules")
     (SITE / "zip").mkdir(parents=True, exist_ok=True)
     (SITE / "icones").mkdir(exist_ok=True)
     (SITE / "apercus").mkdir(exist_ok=True)
@@ -152,9 +155,9 @@ def main():
         (people if creature in characters else ready if complete else later).append(
             f'<li><div class="vues">{"".join(figures)}</div>'
             f'<h3>{badge}{name}</h3><div class="actions">{buttons}</div>'
-            f'<a href="zip/{slug}.zip" download>Télécharger ({size:.0f} Mo)</a></li>')
+            f'<a href="zip/{slug}.zip" download data-goatcounter-click="zip-{slug}">Télécharger ({size:.0f} Mo)</a></li>')
     button = (f'<section class="don"><p>{html.escape(don["texte"])}</p>'
-              f'<a class="bouton" href="{html.escape(link)}" rel="noopener">{html.escape(don["bouton"])}</a></section>'
+              f'<a class="bouton" href="{html.escape(link)}" rel="noopener" data-goatcounter-click="don">{html.escape(don["bouton"])}</a></section>'
               if link else "")
     page = (ROOT / "scripts" / "page.html").read_text(encoding="utf-8")
     heading = "Créatures et personnages offerts" if people else f"{len(ready) + len(later)} créatures offertes"
@@ -162,6 +165,9 @@ def main():
     page = page.replace("{{TITRE}}", heading).replace("{{PERSONNAGES}}", section)
     page = page.replace("{{DON}}", button).replace("{{PRETES}}", "\n".join(ready)).replace("{{EN_COURS}}", "\n".join(later))
     page = page.replace("{{NOMBRE}}", str(len(ready) + len(later))).replace("{{LICENCE}}", LICENSE_URL)
+    script = (f'<script data-goatcounter="https://{counter}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+              if counter else "")
+    page = page.replace("{{COMPTEUR}}", script)
     (SITE / "index.html").write_text(page, encoding="utf-8")
     total = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())
     if total > MAX_BYTES:
