@@ -16,6 +16,9 @@ Tant que `lien` est vide, aucun bouton n'apparaît.
 La page met devant les créatures qui ont repos, marche et attaque. Pour en renvoyer une dans
 « en cours », ajouter son identifiant (nom du zip, ex. `vipfer`) dans la liste de `animations.json`.
 
+## Montrer un personnage
+Dans `manifest.json`, un personnage avec `"publie": false` reste hors de la page. Mettre `true` pour l'afficher.
+
 ## Comment ça marche
 Aucun média n'est rangé dans Git. `scripts/build.py` télécharge les fichiers listés dans `manifest.json`,
 vérifie taille et SHA-256, puis fabrique la page et un zip par créature.

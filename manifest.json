@@ -1832,7 +1832,8 @@
      "bytes": 8683318,
      "sha256": "d9bab5d4e3eb44ce7858bf914a16b5176d09442e3644def68008a8f7c710f3ce"
     }
-   ]
+   ],
+   "publie": true
   }
  ]
 }

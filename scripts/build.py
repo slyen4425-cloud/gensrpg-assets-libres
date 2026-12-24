@@ -18,15 +18,24 @@ def fetch(entry):
     return entry["name"], data
 
 
-ACTIONS = (("repos", "Repos", "idle-opponent-"), ("marche", "Marche", "movement-"),
+ACTIONS = (("repos", "Repos", "idle-"), ("marche", "Marche", "movement-"),
            ("attaque", "Attaque", "attack-"))
+VIEWS = (("face", "Face", ("opponent", "-face")), ("dos", "Dos", ("player", "-dos")))
 
 
-def pick(files, prefix):
-    """Fichier d'une action, vue de face."""
+def pick(files, prefix, marks):
+    """Fichier d'une action pour une vue."""
     for name, data in files:
         stem = name.rsplit(".", 1)[0]
-        if stem.startswith(prefix) and ("opponent" in stem or "-face" in stem):
+        if stem.startswith(prefix) and any(mark in stem for mark in marks):
+            return data
+    return None
+
+
+def still(files, marks):
+    """Image fixe d'une vue (opponent-01, player-01…)."""
+    for name, data in files:
+        if name.startswith(tuple(mark for mark in marks if not mark.startswith("-"))):
             return data
     return None
 
@@ -68,7 +77,7 @@ def main():
     notice = (f"Créatures GenSrpG, licence CC BY 4.0 ({LICENSE_URL}).\n"
               f"Crédit à citer : {manifest['credit']}. Signalez vos modifications.\n")
     ready, later, people = [], [], []
-    characters = manifest.get("personnages", [])
+    characters = [c for c in manifest.get("personnages", []) if c.get("publie", True)]
     for creature in characters + manifest["creatures"]:
         slug, name = creature["slug"], html.escape(creature["name"])
         with ThreadPoolExecutor(6) as pool:
@@ -85,31 +94,50 @@ def main():
             (SITE / "icones" / icon_file).write_bytes(found[1])
             badge = f'<img src="icones/{icon_file}" alt="">'
         size = archive.stat().st_size / 1e6
-        previews = {}
-        for key, label, prefix in ACTIONS:
-            data = pick(files, prefix)
-            if data:
-                preview(data, SITE / "apercus" / f"{slug}-{key}.webp", creature in characters)
-                previews[key] = label
-        if not previews:
-            still = next(data for n, data in files if n.startswith("opponent"))
-            image = Image.open(io.BytesIO(still)).convert("RGBA")
-            image.thumbnail((256, 256))
-            image.save(SITE / "apercus" / f"{slug}-fixe.webp", "WEBP", quality=85)
-        first = next(iter(previews), "fixe")
+        found_views = {}  # action -> {vue: données}
+        for key, _, prefix in ACTIONS:
+            found_views[key] = {view: data for view, _, marks in VIEWS
+                                if (data := pick(files, prefix, marks))}
+        fixed = {view: data for view, _, marks in VIEWS if (data := still(files, marks))}
+        actions = [(key, label) for key, label, _ in ACTIONS if found_views[key]]
+        shown = [(view, label) for view, label, _ in VIEWS
+                 if view in fixed or any(view in found_views[k] for k, _ in actions)]
+
+        def source(action, view):
+            data = found_views.get(action, {}).get(view)
+            name = f"{slug}-{view}-{action if data else 'fixe'}.webp"
+            data = data or fixed.get(view)
+            if not data:
+                return None
+            if not (SITE / "apercus" / name).exists():
+                preview(data, SITE / "apercus" / name, creature in characters)
+            return f"apercus/{name}"
+
+        first = actions[0][0] if actions else "fixe"
+        figures = []
+        for view, label in shown:
+            sources = {key: source(key, view) for key, _ in actions} or {"fixe": source("fixe", view)}
+            data_attrs = "".join(f' data-{key}="{src}"' for key, src in sources.items() if src)
+            start = sources.get(first) or next(src for src in sources.values() if src)
+            caption = f"<figcaption>{label}</figcaption>" if len(shown) > 1 else ""
+            figures.append(f'<figure><img class="apercu" src="{start}"{data_attrs} alt="{name}, {label.lower()}" '
+                           f'width="256" height="256" loading="lazy">{caption}</figure>')
         buttons = "".join(
-            f'<button type="button" data-src="apercus/{slug}-{key}.webp" aria-pressed="{str(key == first).lower()}">{label}</button>'
-            for key, label in previews.items())
-        complete = len(previews) == len(ACTIONS) and slug not in waiting
+            f'<button type="button" data-action="{key}" aria-pressed="{str(key == first).lower()}">{label}</button>'
+            for key, label in actions)
+        complete = slug not in waiting and all(len(found_views[k]) == len(VIEWS) for k, _, _ in ACTIONS)
         (people if creature in characters else ready if complete else later).append(
-            f'<li><img class="apercu" src="apercus/{slug}-{first}.webp" alt="{name}" width="256" height="256" loading="lazy">'
+            f'<li><div class="vues">{"".join(figures)}</div>'
             f'<h3>{badge}{name}</h3><div class="actions">{buttons}</div>'
             f'<a href="zip/{slug}.zip" download>Télécharger ({size:.0f} Mo)</a></li>')
     button = (f'<section class="don"><p>{html.escape(don["texte"])}</p>'
               f'<a class="bouton" href="{html.escape(link)}" rel="noopener">{html.escape(don["bouton"])}</a></section>'
               if link else "")
     page = (ROOT / "scripts" / "page.html").read_text(encoding="utf-8")
-    page = page.replace("{{DON}}", button).replace("{{PERSOS}}", "\n".join(people)).replace("{{NB_PERSOS}}", str(len(people))).replace("{{PRETES}}", "\n".join(ready)).replace("{{EN_COURS}}", "\n".join(later))
+    heading = "Créatures et personnages offerts" if people else f"{len(ready) + len(later)} créatures offertes"
+    section = ('<h2>Personnages</h2>\n<ul>\n' + "\n".join(people) + '\n</ul>') if people else ""
+    page = page.replace("{{TITRE}}", heading).replace("{{PERSONNAGES}}", section)
+    page = page.replace("{{DON}}", button).replace("{{PRETES}}", "\n".join(ready)).replace("{{EN_COURS}}", "\n".join(later))
     page = page.replace("{{NOMBRE}}", str(len(ready) + len(later))).replace("{{LICENCE}}", LICENSE_URL)
     (SITE / "index.html").write_text(page, encoding="utf-8")
     total = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())
