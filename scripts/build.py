@@ -31,7 +31,7 @@ def pick(files, prefix):
     return None
 
 
-def preview(data, target):
+def preview(data, target, crop=False):
     """Petit WebP animé, depuis un GIF/WebP animé ou une bande de cases carrées."""
     image = Image.open(io.BytesIO(data))
     if getattr(image, "is_animated", False):
@@ -44,6 +44,11 @@ def preview(data, target):
         sheet = image.convert("RGBA")
         frames = [sheet.crop((x, 0, x + side, side)) for x in range(0, sheet.width - side + 1, side)]
         durations = [100] * len(frames)
+    if crop:
+        boxes = [b for b in (f.getchannel("A").getbbox() for f in frames) if b]
+        box = (min(b[0] for b in boxes), min(b[1] for b in boxes),
+               max(b[2] for b in boxes), max(b[3] for b in boxes))
+        frames = [f.crop(box) for f in frames]
     for frame in frames:
         frame.thumbnail((256, 256))
     frames[0].save(target, "WEBP", save_all=True, append_images=frames[1:],
@@ -62,8 +67,9 @@ def main():
     waiting = set(json.loads((ROOT / "animations.json").read_text(encoding="utf-8"))["en_cours"])
     notice = (f"Créatures GenSrpG, licence CC BY 4.0 ({LICENSE_URL}).\n"
               f"Crédit à citer : {manifest['credit']}. Signalez vos modifications.\n")
-    ready, later = [], []
-    for creature in manifest["creatures"]:
+    ready, later, people = [], [], []
+    characters = manifest.get("personnages", [])
+    for creature in characters + manifest["creatures"]:
         slug, name = creature["slug"], html.escape(creature["name"])
         with ThreadPoolExecutor(6) as pool:
             files = list(pool.map(fetch, creature["files"]))
@@ -72,15 +78,18 @@ def main():
             z.writestr(f"{slug}/LICENCE.txt", notice)
             for filename, data in files:
                 z.writestr(f"{slug}/{filename}", data)
-        icon_name, icon = next(f for f in files if f[0].startswith("icon"))
-        icon_file = f"{slug}{pathlib.Path(icon_name).suffix}"
-        (SITE / "icones" / icon_file).write_bytes(icon)
+        badge = ""
+        found = next((f for f in files if f[0].startswith("icon")), None)
+        if found:
+            icon_file = f"{slug}{pathlib.Path(found[0]).suffix}"
+            (SITE / "icones" / icon_file).write_bytes(found[1])
+            badge = f'<img src="icones/{icon_file}" alt="">'
         size = archive.stat().st_size / 1e6
         previews = {}
         for key, label, prefix in ACTIONS:
             data = pick(files, prefix)
             if data:
-                preview(data, SITE / "apercus" / f"{slug}-{key}.webp")
+                preview(data, SITE / "apercus" / f"{slug}-{key}.webp", creature in characters)
                 previews[key] = label
         if not previews:
             still = next(data for n, data in files if n.startswith("opponent"))
@@ -92,21 +101,21 @@ def main():
             f'<button type="button" data-src="apercus/{slug}-{key}.webp" aria-pressed="{str(key == first).lower()}">{label}</button>'
             for key, label in previews.items())
         complete = len(previews) == len(ACTIONS) and slug not in waiting
-        (ready if complete else later).append(
+        (people if creature in characters else ready if complete else later).append(
             f'<li><img class="apercu" src="apercus/{slug}-{first}.webp" alt="{name}" width="256" height="256" loading="lazy">'
-            f'<h3><img src="icones/{icon_file}" alt="">{name}</h3><div class="actions">{buttons}</div>'
+            f'<h3>{badge}{name}</h3><div class="actions">{buttons}</div>'
             f'<a href="zip/{slug}.zip" download>Télécharger ({size:.0f} Mo)</a></li>')
     button = (f'<section class="don"><p>{html.escape(don["texte"])}</p>'
               f'<a class="bouton" href="{html.escape(link)}" rel="noopener">{html.escape(don["bouton"])}</a></section>'
               if link else "")
     page = (ROOT / "scripts" / "page.html").read_text(encoding="utf-8")
-    page = page.replace("{{DON}}", button).replace("{{PRETES}}", "\n".join(ready)).replace("{{EN_COURS}}", "\n".join(later))
+    page = page.replace("{{DON}}", button).replace("{{PERSOS}}", "\n".join(people)).replace("{{NB_PERSOS}}", str(len(people))).replace("{{PRETES}}", "\n".join(ready)).replace("{{EN_COURS}}", "\n".join(later))
     page = page.replace("{{NOMBRE}}", str(len(ready) + len(later))).replace("{{LICENCE}}", LICENSE_URL)
     (SITE / "index.html").write_text(page, encoding="utf-8")
     total = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())
     if total > MAX_BYTES:
         raise SystemExit(f"Site trop gros : {total} octets")
-    print(f"{len(ready)} complètes, {len(later)} en cours, {total / 1e6:.0f} Mo")
+    print(f"{len(people)} personnages, {len(ready)} complètes, {len(later)} en cours, {total / 1e6:.0f} Mo")
 
 
 if __name__ == "__main__":

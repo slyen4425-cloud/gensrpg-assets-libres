@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GenSrpG — {{NOMBRE}} créatures offertes</title>
+<title>GenSrpG — créatures et personnages offerts</title>
 <style>
 body{margin:0;background:#171922;color:#f2f2f5;font:16px/1.5 system-ui,sans-serif}
 main{max-width:1000px;margin:auto;padding:16px}
@@ -23,11 +23,16 @@ button[aria-pressed="true"]{background:#9fd0ff;color:#171922}
 </head>
 <body>
 <main>
-<h1>{{NOMBRE}} créatures offertes</h1>
+<h1>Créatures et personnages offerts</h1>
+<p>{{NOMBRE}} créatures et {{NB_PERSOS}} personnage(s).</p>
 <p>Licence <a href="{{LICENCE}}">CC BY 4.0</a> : usage libre, même commercial, en citant
 <strong>GenSrpG (slyen4425-cloud)</strong> et en signalant vos modifications.</p>
 {{DON}}
-<h2>Animations complètes</h2>
+<h2>Personnages</h2>
+<ul>
+{{PERSOS}}
+</ul>
+<h2>Créatures aux animations complètes</h2>
 <p>Repos, marche et attaque.</p>
 <ul>
 {{PRETES}}
