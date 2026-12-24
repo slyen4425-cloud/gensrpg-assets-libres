@@ -1,6 +1,8 @@
 """Construit le site : télécharge les fichiers épinglés, vérifie, zippe, écrit la page."""
-import hashlib, html, json, pathlib, urllib.request, zipfile
+import hashlib, html, io, json, pathlib, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
+
+from PIL import Image, ImageSequence
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -16,6 +18,38 @@ def fetch(entry):
     return entry["name"], data
 
 
+ACTIONS = (("repos", "Repos", "idle-opponent-"), ("marche", "Marche", "movement-"),
+           ("attaque", "Attaque", "attack-"))
+
+
+def pick(files, prefix):
+    """Fichier d'une action, vue de face."""
+    for name, data in files:
+        stem = name.rsplit(".", 1)[0]
+        if stem.startswith(prefix) and ("opponent" in stem or "-face" in stem):
+            return data
+    return None
+
+
+def preview(data, target):
+    """Petit WebP animé, depuis un GIF/WebP animé ou une bande de cases carrées."""
+    image = Image.open(io.BytesIO(data))
+    if getattr(image, "is_animated", False):
+        frames, durations = [], []
+        for frame in ImageSequence.Iterator(image):
+            frames.append(frame.convert("RGBA"))
+            durations.append(frame.info.get("duration") or 100)
+    else:
+        side = image.height
+        sheet = image.convert("RGBA")
+        frames = [sheet.crop((x, 0, x + side, side)) for x in range(0, sheet.width - side + 1, side)]
+        durations = [100] * len(frames)
+    for frame in frames:
+        frame.thumbnail((256, 256))
+    frames[0].save(target, "WEBP", save_all=True, append_images=frames[1:],
+                   duration=durations, loop=0, quality=80, method=4)
+
+
 def main():
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     don = json.loads((ROOT / "don.json").read_text(encoding="utf-8"))
@@ -24,9 +58,11 @@ def main():
         raise SystemExit("don.json : « lien » doit commencer par https://")
     (SITE / "zip").mkdir(parents=True, exist_ok=True)
     (SITE / "icones").mkdir(exist_ok=True)
+    (SITE / "apercus").mkdir(exist_ok=True)
+    waiting = set(json.loads((ROOT / "animations.json").read_text(encoding="utf-8"))["en_cours"])
     notice = (f"Créatures GenSrpG, licence CC BY 4.0 ({LICENSE_URL}).\n"
               f"Crédit à citer : {manifest['credit']}. Signalez vos modifications.\n")
-    cards = []
+    ready, later = [], []
     for creature in manifest["creatures"]:
         slug, name = creature["slug"], html.escape(creature["name"])
         with ThreadPoolExecutor(6) as pool:
@@ -40,19 +76,37 @@ def main():
         icon_file = f"{slug}{pathlib.Path(icon_name).suffix}"
         (SITE / "icones" / icon_file).write_bytes(icon)
         size = archive.stat().st_size / 1e6
-        cards.append(f'<li><img src="icones/{icon_file}" alt="" loading="lazy"><h2>{name}</h2>'
-                     f'<a href="zip/{slug}.zip" download>Télécharger ({size:.0f} Mo)</a></li>')
+        previews = {}
+        for key, label, prefix in ACTIONS:
+            data = pick(files, prefix)
+            if data:
+                preview(data, SITE / "apercus" / f"{slug}-{key}.webp")
+                previews[key] = label
+        if not previews:
+            still = next(data for n, data in files if n.startswith("opponent"))
+            image = Image.open(io.BytesIO(still)).convert("RGBA")
+            image.thumbnail((256, 256))
+            image.save(SITE / "apercus" / f"{slug}-fixe.webp", "WEBP", quality=85)
+        first = next(iter(previews), "fixe")
+        buttons = "".join(
+            f'<button type="button" data-src="apercus/{slug}-{key}.webp" aria-pressed="{str(key == first).lower()}">{label}</button>'
+            for key, label in previews.items())
+        complete = len(previews) == len(ACTIONS) and slug not in waiting
+        (ready if complete else later).append(
+            f'<li><img class="apercu" src="apercus/{slug}-{first}.webp" alt="{name}" width="256" height="256" loading="lazy">'
+            f'<h3><img src="icones/{icon_file}" alt="">{name}</h3><div class="actions">{buttons}</div>'
+            f'<a href="zip/{slug}.zip" download>Télécharger ({size:.0f} Mo)</a></li>')
     button = (f'<section class="don"><p>{html.escape(don["texte"])}</p>'
               f'<a class="bouton" href="{html.escape(link)}" rel="noopener">{html.escape(don["bouton"])}</a></section>'
               if link else "")
     page = (ROOT / "scripts" / "page.html").read_text(encoding="utf-8")
-    page = page.replace("{{DON}}", button).replace("{{CARTES}}", "\n".join(cards))
-    page = page.replace("{{NOMBRE}}", str(len(cards))).replace("{{LICENCE}}", LICENSE_URL)
+    page = page.replace("{{DON}}", button).replace("{{PRETES}}", "\n".join(ready)).replace("{{EN_COURS}}", "\n".join(later))
+    page = page.replace("{{NOMBRE}}", str(len(ready) + len(later))).replace("{{LICENCE}}", LICENSE_URL)
     (SITE / "index.html").write_text(page, encoding="utf-8")
     total = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())
     if total > MAX_BYTES:
         raise SystemExit(f"Site trop gros : {total} octets")
-    print(f"{len(cards)} créatures, {total / 1e6:.0f} Mo")
+    print(f"{len(ready)} complètes, {len(later)} en cours, {total / 1e6:.0f} Mo")
 
 
 if __name__ == "__main__":
