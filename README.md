@@ -1,1 +1,17 @@
-# gensrpg-assets-libres
+# GenSrpG — créatures offertes
+
+29 créatures (vues de face et de dos, icône, animations disponibles) offertes sous licence
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) : usage libre, même commercial,
+à condition de citer **GenSrpG (slyen4425-cloud)**, de donner le lien de la licence et de signaler les modifications.
+
+Galerie et téléchargements : <https://slyen4425-cloud.github.io/gensrpg-assets-libres/>
+
+La licence couvre les images listées dans `manifest.json`. Le nom « GenSrpG » n'est pas cédé.
+
+## Modifier la demande de don
+Éditer `don.json` (crayon sur GitHub) : coller l'adresse de la page de don dans `lien`.
+Tant que `lien` est vide, aucun bouton n'apparaît.
+
+## Comment ça marche
+Aucun média n'est rangé dans Git. `scripts/build.py` télécharge les fichiers listés dans `manifest.json`,
+vérifie taille et SHA-256, puis fabrique la page et un zip par créature.
