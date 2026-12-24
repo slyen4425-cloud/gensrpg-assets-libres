@@ -1790,5 +1790,50 @@
     }
    ]
   }
+ ],
+ "personnages": [
+  {
+   "name": "Samouraï jaune",
+   "slug": "samourai-jaune",
+   "files": [
+    {
+     "name": "idle-opponent-repos.gif",
+     "url": "https://github.com/slyen4425-cloud/gensrpg-assets-libres/releases/download/Samourai_v1/Samourais_jaune_idle.gif",
+     "bytes": 1611469,
+     "sha256": "6d79262c4ea8ae1e80040f66fb9a5d06b1b27da462eb4d4a552369233db4b161"
+    },
+    {
+     "name": "movement-face-marche.gif",
+     "url": "https://github.com/slyen4425-cloud/gensrpg-assets-libres/releases/download/Samourai_v1/Samourai_jaune_mouve_frame.gif",
+     "bytes": 1707976,
+     "sha256": "dbc2cc81d6f4bd5018e4238d1eac8f7b05ca2a141abfb8bf16740f4fd52624e8"
+    },
+    {
+     "name": "attack-face-attaque.gif",
+     "url": "https://github.com/slyen4425-cloud/gensrpg-assets-libres/releases/download/Samourai_v1/Samourai_jaune_attaque.gif",
+     "bytes": 1757574,
+     "sha256": "49e96e51b3b58b1a59d3ffc271395979fd2fdfac8a74d0da962b89c557aaaa11"
+    },
+    {
+     "name": "frames-repos.zip",
+     "url": "https://github.com/slyen4425-cloud/gensrpg-assets-libres/releases/download/Samourai_v1/Samourai_jaune_idle_all_frame.zip",
+     "bytes": 8418202,
+     "sha256": "f1d03b8605d78f992b349a49e19674abb0a2a3fa24da5dcebc1830d3b0ffc234"
+    },
+    {
+     "name": "frames-marche.zip",
+     "url": "https://github.com/slyen4425-cloud/gensrpg-assets-libres/releases/download/Samourai_v1/Samurai_jaune_mouve.zip",
+     "bytes": 6491694,
+     "sha256": "4c4a72097c2dd0acbccb504a5502211ed85f32d47fb5508b7ecbbb11f0c4340f"
+    },
+    {
+     "name": "frames-attaque.zip",
+     "url": "https://github.com/slyen4425-cloud/gensrpg-assets-libres/releases/download/Samourai_v1/Samourai_jaune_attaque_frame.zip",
+     "bytes": 8683318,
+     "sha256": "d9bab5d4e3eb44ce7858bf914a16b5176d09442e3644def68008a8f7c710f3ce"
+    }
+   ],
+   "publie": true
+  }
  ]
 }

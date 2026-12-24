@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GenSrpG — {{NOMBRE}} créatures offertes</title>
+<title>GenSrpG — {{TITRE}}</title>
 <style>
 body{margin:0;background:#171922;color:#f2f2f5;font:16px/1.5 system-ui,sans-serif}
 main{max-width:1000px;margin:auto;padding:16px}
 a{color:#9fd0ff}
-ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
 li{background:#232634;border-radius:12px;padding:12px;text-align:center}
+.vues{display:flex;justify-content:center;gap:4px}
+figure{margin:0;flex:1;max-width:256px}
+figcaption{font-size:.8rem;color:#b9bccb}
 .apercu{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
 h2{font-size:1.2rem;margin:24px 0 0}
 h3{font-size:1rem;margin:8px 0;display:flex;gap:6px;justify-content:center;align-items:center}
@@ -23,10 +26,11 @@ button[aria-pressed="true"]{background:#9fd0ff;color:#171922}
 </head>
 <body>
 <main>
-<h1>{{NOMBRE}} créatures offertes</h1>
+<h1>{{TITRE}}</h1>
 <p>Licence <a href="{{LICENCE}}">CC BY 4.0</a> : usage libre, même commercial, en citant
 <strong>GenSrpG (slyen4425-cloud)</strong> et en signalant vos modifications.</p>
 {{DON}}
+{{PERSONNAGES}}
 <h2>Animations complètes</h2>
 <p>Repos, marche et attaque.</p>
 <ul>
@@ -40,10 +44,13 @@ button[aria-pressed="true"]{background:#9fd0ff;color:#171922}
 </main>
 <script>
 document.addEventListener("click", function (event) {
-  var button = event.target.closest("button[data-src]");
+  var button = event.target.closest("button[data-action]");
   if (!button) return;
   var card = button.closest("li");
-  card.querySelector(".apercu").src = button.dataset.src;
+  card.querySelectorAll(".apercu").forEach(function (image) {
+    var source = image.getAttribute("data-" + button.dataset.action);
+    if (source) image.src = source;
+  });
   card.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b === button); });
 });
 </script>

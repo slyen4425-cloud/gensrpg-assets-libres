@@ -1,6 +1,6 @@
-# GenSrpG — créatures offertes
+# GenSrpG — créatures et personnages offerts
 
-29 créatures (vues de face et de dos, icône, animations disponibles) offertes sous licence
+29 créatures et 1 personnage (vues de face et de dos, icône, animations disponibles) offertes sous licence
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) : usage libre, même commercial,
 à condition de citer **GenSrpG (slyen4425-cloud)**, de donner le lien de la licence et de signaler les modifications.
 
@@ -15,6 +15,9 @@ Tant que `lien` est vide, aucun bouton n'apparaît.
 ## Ranger les animations
 La page met devant les créatures qui ont repos, marche et attaque. Pour en renvoyer une dans
 « en cours », ajouter son identifiant (nom du zip, ex. `vipfer`) dans la liste de `animations.json`.
+
+## Montrer un personnage
+Dans `manifest.json`, un personnage avec `"publie": false` reste hors de la page. Mettre `true` pour l'afficher.
 
 ## Comment ça marche
 Aucun média n'est rangé dans Git. `scripts/build.py` télécharge les fichiers listés dans `manifest.json`,
