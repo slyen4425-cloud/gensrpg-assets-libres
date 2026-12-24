@@ -1,5 +1,5 @@
 """Construit le site : télécharge les fichiers épinglés, vérifie, zippe, écrit la page."""
-import hashlib, html, io, json, pathlib, urllib.request, zipfile
+import hashlib, html, io, json, pathlib, time, urllib.error, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image, ImageSequence
@@ -11,8 +11,15 @@ MAX_BYTES = 900_000_000
 
 
 def fetch(entry):
-    with urllib.request.urlopen(entry["url"], timeout=180) as response:
-        data = response.read()
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(entry["url"], timeout=180) as response:
+                data = response.read()
+            break
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 500, 502, 503) or attempt == 4:
+                raise
+            time.sleep(15 * (attempt + 1))
     if len(data) != entry["bytes"] or hashlib.sha256(data).hexdigest() != entry["sha256"]:
         raise SystemExit(f"Empreinte différente : {entry['url']}")
     return entry["name"], data
@@ -38,6 +45,22 @@ def still(files, marks):
         if name.startswith(tuple(mark for mark in marks if not mark.startswith("-"))):
             return data
     return None
+
+
+def layout(files):
+    """Range le contenu d'un zip : les archives « frames-x.zip » deviennent des dossiers x/."""
+    for name, data in files:
+        stem, _, ext = name.rpartition(".")
+        if stem.startswith("frames-") and ext == "zip":
+            folder = stem.removeprefix("frames-")
+            with zipfile.ZipFile(io.BytesIO(data)) as inner:
+                for item in inner.infolist():
+                    if not item.is_dir():
+                        yield f"{folder}/{pathlib.PurePosixPath(item.filename).name}", inner.read(item)
+        elif stem.startswith(("idle-", "movement-face", "attack-face")) and ext == "gif":
+            yield f"{stem.rsplit('-', 1)[1]}.gif", data
+        else:
+            yield name, data
 
 
 def preview(data, target, crop=False):
@@ -85,7 +108,7 @@ def main():
         archive = SITE / "zip" / f"{slug}.zip"
         with zipfile.ZipFile(archive, "w", zipfile.ZIP_STORED) as z:
             z.writestr(f"{slug}/LICENCE.txt", notice)
-            for filename, data in files:
+            for filename, data in (layout(files) if creature in characters else files):
                 z.writestr(f"{slug}/{filename}", data)
         badge = ""
         found = next((f for f in files if f[0].startswith("icon")), None)
