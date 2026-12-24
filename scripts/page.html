@@ -10,8 +10,13 @@ main{max-width:1000px;margin:auto;padding:16px}
 a{color:#9fd0ff}
 ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 li{background:#232634;border-radius:12px;padding:12px;text-align:center}
-li img{width:100%;aspect-ratio:1;object-fit:contain}
-h2{font-size:1rem;margin:8px 0}
+.apercu{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+h2{font-size:1.2rem;margin:24px 0 0}
+h3{font-size:1rem;margin:8px 0;display:flex;gap:6px;justify-content:center;align-items:center}
+h3 img{width:28px;height:28px}
+.actions{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}
+button{background:#323648;color:inherit;border:0;border-radius:999px;padding:6px 10px;font:inherit;font-size:.85rem;cursor:pointer}
+button[aria-pressed="true"]{background:#9fd0ff;color:#171922}
 .don{background:#2b2740;border-radius:12px;padding:16px;text-align:center}
 .bouton{display:inline-block;background:#ffc857;color:#171922;font-weight:700;padding:12px 24px;border-radius:999px;text-decoration:none}
 </style>
@@ -22,9 +27,25 @@ h2{font-size:1rem;margin:8px 0}
 <p>Licence <a href="{{LICENCE}}">CC BY 4.0</a> : usage libre, même commercial, en citant
 <strong>GenSrpG (slyen4425-cloud)</strong> et en signalant vos modifications.</p>
 {{DON}}
+<h2>Animations complètes</h2>
+<p>Repos, marche et attaque.</p>
 <ul>
-{{CARTES}}
+{{PRETES}}
+</ul>
+<h2>Animations encore en cours</h2>
+<p>Images fournies, toutes les animations ne sont pas faites.</p>
+<ul>
+{{EN_COURS}}
 </ul>
 </main>
+<script>
+document.addEventListener("click", function (event) {
+  var button = event.target.closest("button[data-src]");
+  if (!button) return;
+  var card = button.closest("li");
+  card.querySelector(".apercu").src = button.dataset.src;
+  card.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b === button); });
+});
+</script>
 </body>
 </html>
