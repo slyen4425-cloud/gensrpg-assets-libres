@@ -1,6 +1,6 @@
 # GenSrpG — créatures et personnages offerts
 
-29 créatures et 1 personnage (vues de face et de dos, icône, animations disponibles) offertes sous licence
+30 créatures et 1 personnage (vues de face et de dos, icône, animations disponibles) offertes sous licence
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) : usage libre, même commercial,
 à condition de citer **GenSrpG (slyen4425-cloud)**, de donner le lien de la licence et de signaler les modifications.
 
