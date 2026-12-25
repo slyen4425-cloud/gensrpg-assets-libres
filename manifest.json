@@ -740,9 +740,9 @@
     },
     {
      "name": "icon-01.webp",
-     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/scarabacier/release-v1/icon-opponent.webp",
-     "bytes": 109726,
-     "sha256": "162d5fbbee2be7c9e5bdf1656f271acfaf8285cca95d9dd2ac03c05615740b6f"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/scarabacier/release-v1/icon-medallion.webp",
+     "bytes": 310032,
+     "sha256": "6ffd6835cb417622289c7c1c6dcc0f268e335675250176095ff7d1ebeff31d83"
     },
     {
      "name": "idle-opponent-v2.webp",
@@ -1004,9 +1004,9 @@
     },
     {
      "name": "icon-01.webp",
-     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/selachombre/release-v1/icon-opponent.webp",
-     "bytes": 206460,
-     "sha256": "abc94883f963200d297ef18b1313607bf53dd4d36af1ef5df2bcf2ed1dc0a90e"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/selachombre/release-v1/icon-medallion.webp",
+     "bytes": 325354,
+     "sha256": "180ce88359185cb6ac9ab1b5fe924ad8b2d316c97d36a7df072595b0322a7b40"
     },
     {
      "name": "idle-opponent-v2.webp",
@@ -1075,10 +1075,10 @@
      "sha256": "25b3f1eea1932c4e333c8280607827b61d5c86f7793f2a5025a1a245de928ec8"
     },
     {
-     "name": "icon-01.png",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/runtime/creature_pourpre_icone.png",
-     "bytes": 288941,
-     "sha256": "46a2846ee99a230d70cb980b3d0e6f367e572b84eb15b3e2cbcc5a70fcfcd48f"
+     "name": "icon-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/pourpre/release-v1/icon-medallion.webp",
+     "bytes": 292684,
+     "sha256": "54bb38508efdd3162df2dddce7ce6b61adf12d5ad026b39ad6f66ff8b7b18d30"
     },
     {
      "name": "idle-opponent-gif-v1.gif",
