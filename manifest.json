@@ -79,34 +79,70 @@
    "slug": "venombre",
    "files": [
     {
+     "name": "attack-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_attaque_face.webp",
+     "bytes": 1004506,
+     "sha256": "781882e77ea0ff453e24cdbbe69ca4bc9baf8058cc54d10d74160bbfd626311f"
+    },
+    {
+     "name": "attack-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_attaque_dos.webp",
+     "bytes": 949684,
+     "sha256": "5edf267dd9681bc20d049f9799dd3ccaffa06400a743e04007e937d1b3cd1bbd"
+    },
+    {
      "name": "icon-01.webp",
      "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/venombre/runtime/venombre_icon.webp",
      "bytes": 56750,
      "sha256": "774df330b9318611ea99d53aa34a5b5545fac35e84dd2259ef6e844569d287a2"
     },
     {
-     "name": "idle-opponent-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/venombre/animations/idle/opponent/venombre_idle_face.gif",
-     "bytes": 889588,
-     "sha256": "6c1db77ba6694b13d57f36c53c44c377aa31a3ea0b42a6591b472f3d8c271c40"
+     "name": "idle-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_repos_face.webp",
+     "bytes": 1216350,
+     "sha256": "662055960ae1569c17a8bfb3ca535a5feb9dfc99a90aee138dce7f54a32f3ef2"
     },
     {
-     "name": "idle-player-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/venombre/animations/idle/player/venombre_idle_dos.gif",
-     "bytes": 928327,
-     "sha256": "33aad3a29a0ec4df7e06b57d6d367dc80a682eab9b7253b88c558cae12c763bc"
+     "name": "idle-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_repos_dos.webp",
+     "bytes": 1139960,
+     "sha256": "14111c43f5cacd0c03911706de81962fbf41a6e816465069862ccd052cec3c4b"
+    },
+    {
+     "name": "ko-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_ko_face.webp",
+     "bytes": 708960,
+     "sha256": "df3f350bd46ae0267025ca7277fefecf0450165e23836044ba9b828038095725"
+    },
+    {
+     "name": "ko-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_ko_dos.webp",
+     "bytes": 697218,
+     "sha256": "13f8e762d7c8cfaa9c946225921dbb6b111ddba18712daff1040c91aa4ad71df"
+    },
+    {
+     "name": "movement-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_course_face.webp",
+     "bytes": 619534,
+     "sha256": "ccb657906aa9e9e01cdbc1218651b0134e6f6427106216d262b662afd7067a6c"
+    },
+    {
+     "name": "movement-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Venombre_course_dos.webp",
+     "bytes": 595652,
+     "sha256": "ed8a9e6de56692e0283c8a370d652f10bd1ec9c157c9cea512fb6fbc7b7be406"
     },
     {
      "name": "opponent-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/venombre/runtime/venombre_opponent.webp",
-     "bytes": 198664,
-     "sha256": "effa3f01e5f53f0c0e10d8362144bbaa650919ea502652dd2dd85b3a651ef733"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/venombre/release-v9/model-opponent.webp",
+     "bytes": 215426,
+     "sha256": "b8964266c44c0aafad63e60a229acfd6b6a6feba5a79b68c5129f32b5f50fd84"
     },
     {
      "name": "player-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/venombre/runtime/venombre_player.webp",
-     "bytes": 198660,
-     "sha256": "75facf59803c9ccf9139a46c9cbf51ca950f67c6c8ab7a2da12dc8103e20b79c"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/venombre/release-v9/model-player.webp",
+     "bytes": 201466,
+     "sha256": "87649a4036e82b17b07318aa8fd038d4517beccf4444cea9244a445e1f95c7fa"
     }
    ]
   },
@@ -295,16 +331,16 @@
    "slug": "maraileron",
    "files": [
     {
-     "name": "attack-opponent-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/animations/attack/opponent/atlases/maraileron_attack_opponent_12_atlas.webp",
-     "bytes": 463564,
-     "sha256": "875850d7699430caf1bff81ff02f8786551f1185c8d544e1b6b3cc2fedb00233"
+     "name": "attack-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_attaque_face.webp",
+     "bytes": 872062,
+     "sha256": "b4c6296df23496b09c7edb23ae8caedf4513b37522a3e0cdcf069f09f6c29ab1"
     },
     {
-     "name": "attack-player-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/animations/attack/player/atlases/maraileron_attack_player_12_atlas.webp",
-     "bytes": 425000,
-     "sha256": "cdea2789ecbf95a1861a2d439c89f5a56c218488ba7e010eab7048dee3f08a2d"
+     "name": "attack-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_attaque_dos.webp",
+     "bytes": 729888,
+     "sha256": "4e971db7593ad720d8cf9cda086da39c532e067bd0c4dc45c17157555d8f3ebd"
     },
     {
      "name": "icon-01.webp",
@@ -313,40 +349,52 @@
      "sha256": "1918362f96d443fe382b1ad2cb5c59f8b9c07d9af1c81d68fd7f05e7b9936924"
     },
     {
-     "name": "idle-opponent-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/animations/idle/opponent/maraileron_idle_face.gif",
-     "bytes": 568615,
-     "sha256": "afb9c7216473d2e7e49f36d926ce5de7e5e49b31b7eb287cf4bf031644f128fb"
+     "name": "idle-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_repos_face.webp",
+     "bytes": 799680,
+     "sha256": "6e10b6df374ff7614d2de24da81c4fb62f8d6815bd36d888723e97cb185dc2cd"
     },
     {
-     "name": "idle-player-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/animations/idle/player/maraileron_idle_dos.gif",
-     "bytes": 527247,
-     "sha256": "36fe9941c9ff1faa6d1abe013f2103c043ee7ece1a193cb716aa5b00b3d17883"
+     "name": "idle-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_repos_dos.webp",
+     "bytes": 699266,
+     "sha256": "1489b48ee9ea4c6f404b4cb3d4ad4fbd122b0bb1e4ddce5c76465b4e5a82fa39"
     },
     {
-     "name": "movement-opponent-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/animations/movement/opponent/atlases/maraileron_movement_opponent_12_atlas.webp",
-     "bytes": 321416,
-     "sha256": "b2766fb63682b5c2407efd7995abda3153ca8e57edc3ee63c9d16992943d7170"
+     "name": "ko-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_ko_face.webp",
+     "bytes": 526184,
+     "sha256": "63d5288585ce0b2c9cd426b6c3a7f8c921f864c540dd9b80e18f0cdeee1a8cf3"
     },
     {
-     "name": "movement-player-6-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/animations/movement/player/atlases/maraileron_movement_player_6_atlas.webp",
-     "bytes": 114402,
-     "sha256": "7c2309efd497ab82a369567ae673b9331640acfc2cdaf141ae3bdf3de20f3118"
+     "name": "ko-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_ko_dos.webp",
+     "bytes": 443680,
+     "sha256": "11871802f9da93da089aa282fd197f76bd43c52ccfd84bbd7c00b9bb622a4999"
+    },
+    {
+     "name": "movement-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_nage_face.webp",
+     "bytes": 527544,
+     "sha256": "3e09ee32f4cf45ea3978f5691d88d02a01d17fcfc43b2357e2639274ef8df4c8"
+    },
+    {
+     "name": "movement-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Maraileron_nage_dos.webp",
+     "bytes": 451278,
+     "sha256": "94e16c6685577a9681d4f0b93dd94b6cf4377d38d04c9f33108ae8e1a47fc05b"
     },
     {
      "name": "opponent-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/runtime/maraileron_opponent.webp",
-     "bytes": 27872,
-     "sha256": "9bfa0a1dcfdaf7ca71d5c83903e8af3a2604bd1b9f5b0c4ac75382b414d20f62"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/maraileron/release-v9/model-opponent.webp",
+     "bytes": 105322,
+     "sha256": "ea040997afaef23a8e360fb935805098a1a3a294e7642952047eb8436a616630"
     },
     {
      "name": "player-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/maraileron/runtime/maraileron_player.webp",
-     "bytes": 24740,
-     "sha256": "f4f50e4c86bfd5c53cedda0baf6dce974f88bd03239c4dea86dda2cdb5c961d2"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/maraileron/release-v9/model-player.webp",
+     "bytes": 90832,
+     "sha256": "7981f47a2c33703afe7ea43bdba230f1e25c7cd4e5d5236c77ef5f675d08c416"
     }
    ]
   },
@@ -355,16 +403,16 @@
    "slug": "ailevent",
    "files": [
     {
-     "name": "attack-opponent-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/animations/attack/opponent/atlases/ailevent_attack_opponent_12_atlas.webp",
-     "bytes": 526734,
-     "sha256": "7631d9664b68d238a81d888afd1eb3c85ffc18d846ff2b84297d40ac53fd3f06"
+     "name": "attack-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_attaque_face.webp",
+     "bytes": 1117374,
+     "sha256": "1f2a5f078b7c38cfe1805622f2d253ea4f5a86ab690e8ebee30f0fbb11cbef85"
     },
     {
-     "name": "attack-player-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/animations/attack/player/atlases/ailevent_attack_player_12_atlas.webp",
-     "bytes": 582550,
-     "sha256": "b98f9e2c2f0a12f4088768cd539ca5dab4c37b2f67c3d43f19bcf6db75adb25c"
+     "name": "attack-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_attaque_dos.webp",
+     "bytes": 972578,
+     "sha256": "2b3087319639127ec81a03403497d0031d539a08ec5d4c1de13c7747ca0d7eef"
     },
     {
      "name": "icon-01.webp",
@@ -373,40 +421,52 @@
      "sha256": "83368cf961c512816aea0550effbfe1ecd47214705b0eff30711b9c443c742cc"
     },
     {
-     "name": "idle-opponent-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/animations/idle/opponent/ailevent_idle_face.gif",
-     "bytes": 841357,
-     "sha256": "c9f4a20c995e807fc35f864f5abc49db6ff292462763d8bbc70768241fd4e13f"
+     "name": "idle-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_repos_face.webp",
+     "bytes": 1774884,
+     "sha256": "524cc8c1c8d7006ed6c9e8ee09a7660e9b39aaaabb1b27dce22bd66dfbbbc27d"
     },
     {
-     "name": "idle-player-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/animations/idle/player/ailevent_idle_dos.gif",
-     "bytes": 1022590,
-     "sha256": "751cb587db4fc3e995514412c16c04034f100462c310cc56361ca994c64c5283"
+     "name": "idle-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_repos_dos.webp",
+     "bytes": 1452634,
+     "sha256": "b9c8c4693205bca7026ae098f5f53688513aa8c5e86ba5c4767ba6a19767b049"
     },
     {
-     "name": "movement-opponent-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/animations/movement/opponent/atlases/ailevent_movement_opponent_12_atlas.webp",
-     "bytes": 509116,
-     "sha256": "f43a826228d8c93b3733a62799138e948f9519fcff3c93b2b897dc4e2c5dc263"
+     "name": "ko-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_ko_face.webp",
+     "bytes": 700324,
+     "sha256": "e0c7b0f0857de7d45ffdef5071be98a5bdcb8eb2ad30c6799f8a5f805682db99"
     },
     {
-     "name": "movement-player-10-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/animations/movement/player/atlases/ailevent_movement_player_10_atlas.webp",
-     "bytes": 347416,
-     "sha256": "6d494ef9740ec0f0b84495146cc5820be8ec7364ec730172bf15b0b1aa0d37a9"
+     "name": "ko-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_ko_dos.webp",
+     "bytes": 603206,
+     "sha256": "f0d6bdd2d67ae5d0592ae9269b8e872649fe12a1ff2fbdedeece105041516145"
+    },
+    {
+     "name": "movement-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_deplacement_face.webp",
+     "bytes": 813474,
+     "sha256": "e51edf324e04fedbfccb8f8ac91d4e16494e5308dba29819acea32dd28972f99"
+    },
+    {
+     "name": "movement-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Ailevent_deplacement_dos.webp",
+     "bytes": 736332,
+     "sha256": "7a195312002b4748a56a82612fb284e6205070ebc257152513421640366d1336"
     },
     {
      "name": "opponent-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/runtime/ailevent_opponent.webp",
-     "bytes": 60648,
-     "sha256": "24f693fbb4b8b22829925e77e5922dc5ee891fdee82c93afb18844f66bb73792"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/ailevent/release-v9/model-opponent.webp",
+     "bytes": 225402,
+     "sha256": "d761e34f50833f069f382acd3021ceb4f0f789aee94de6c7cc27c5385f748c46"
     },
     {
      "name": "player-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/ailevent/runtime/ailevent_player.webp",
-     "bytes": 70738,
-     "sha256": "acf7ebfcb13f97734a0968fe05e7a937efda47ae4b4432229ec5df714a5db027"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/ailevent/release-v9/model-player.webp",
+     "bytes": 177542,
+     "sha256": "a1d23484459eb542fc5dcba2719e36d2392975ce72ae507066f003e0599089f1"
     }
    ]
   },
@@ -691,34 +751,70 @@
    "slug": "chat-mystique",
    "files": [
     {
+     "name": "attack-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_attaque_face.webp",
+     "bytes": 1211430,
+     "sha256": "c39f1b0812e26669bdf0575b45b806667c4bd08a4906a539bce10a7dd6336599"
+    },
+    {
+     "name": "attack-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_attaque_dos.webp",
+     "bytes": 1184694,
+     "sha256": "21b5d882fe6aff952ea7f9968d65134689237448402ad89828c549ed5b69dc83"
+    },
+    {
      "name": "icon-01.webp",
      "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/chat_mystique/runtime/chat_mystique_icon.webp",
      "bytes": 21068,
      "sha256": "da40bcc5f9031ae51f5f0be8c24e4c65fd156ab61105d0cdac50e29b4566918c"
     },
     {
-     "name": "idle-opponent-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/chat_mystique/animations/idle/opponent/noctigriffe_idle_face.gif",
-     "bytes": 909680,
-     "sha256": "75323f53ad08dc0bc25a9f9e56d7f5770591096942c3165bcce63560fde23f15"
+     "name": "idle-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_repos_face.webp",
+     "bytes": 1330770,
+     "sha256": "a1147b6ea045adc3c9efb4bbc162e67cdd988bc821fd62207f6b7ee140b6880b"
     },
     {
-     "name": "idle-player-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/chat_mystique/animations/idle/player/noctigriffe_idle_dos.gif",
-     "bytes": 994048,
-     "sha256": "7df6eae36e5b2fc11b06409b1bdb894d8f4d4bbfe08a093838b03e66c2ee33de"
+     "name": "idle-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_repos_dos.webp",
+     "bytes": 1281142,
+     "sha256": "61f9c868b442338a1e0c3870eedc9bd68f1229af2a6a4c993e32aa4f8ebe17be"
+    },
+    {
+     "name": "ko-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_ko_face.webp",
+     "bytes": 685256,
+     "sha256": "19004fb357a03947739bbc6fefc6501ff2f50029e157cc439a0015f55a9f056c"
+    },
+    {
+     "name": "ko-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_ko_dos.webp",
+     "bytes": 709636,
+     "sha256": "04fe60c5cd9a416dae1873dbeb1e9df4f83971b224b6083df2fa00969c05f6b5"
+    },
+    {
+     "name": "movement-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_course_face.webp",
+     "bytes": 638902,
+     "sha256": "6ba53e6d4a8a8e8b256e3399ccb8e5ab41709b3bf3287c78e0e9ad47154d55fb"
+    },
+    {
+     "name": "movement-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Noctigriffe_course_dos.webp",
+     "bytes": 630724,
+     "sha256": "bb16605dca16c9d8a3c18a320366c4fd893cdf42ccedb0e2c520926ee883467b"
     },
     {
      "name": "opponent-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/chat_mystique/runtime/chat_mystique_opponent.webp",
-     "bytes": 59228,
-     "sha256": "ce5377e0914eb820fa5f5de7aedf3f46161c8d81971870c728ee706f5d047dc5"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/chat-mystique/release-v9/model-opponent.webp",
+     "bytes": 165116,
+     "sha256": "71c76f07c01e74506f4677a8f5421e2c594fa156facfe425b68445a5d7030a9a"
     },
     {
      "name": "player-01.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/chat_mystique/runtime/chat_mystique_player.webp",
-     "bytes": 56090,
-     "sha256": "868849f01bee6d5795c8eb6c8776412621943059a27b3f59fbaa54795c7fb470"
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/chat-mystique/release-v9/model-player.webp",
+     "bytes": 165048,
+     "sha256": "53b44ddb69e9fe4d1c4ffae6a696f40c50239a2ba1446b887471a298b45f7ec0"
     }
    ]
   },
@@ -1063,16 +1159,16 @@
    "slug": "pourpre",
    "files": [
     {
-     "name": "attack-opponent-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/animations/attack/opponent/atlases/creature_pourpre_attack_opponent_12_atlas.webp",
-     "bytes": 1893038,
-     "sha256": "7bb5cd74a4ee99a51eff3882539693da38b373d52ad872318e8403ab21c31c09"
+     "name": "attack-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_attaque_face.webp",
+     "bytes": 710154,
+     "sha256": "095149e4ce502d63555185a6c76291c0b7186d8f14b5e0242fd7c833f75744e5"
     },
     {
-     "name": "attack-player-8-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/animations/attack/player/atlases/creature_pourpre_attack_player_8_atlas.webp",
-     "bytes": 350076,
-     "sha256": "25b3f1eea1932c4e333c8280607827b61d5c86f7793f2a5025a1a245de928ec8"
+     "name": "attack-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_attaque_dos.webp",
+     "bytes": 648586,
+     "sha256": "80833178309b3d42a2cc8e5e5d1fae64fc4961fd060a4d9b3603ad0e5defba45"
     },
     {
      "name": "icon-01.webp",
@@ -1081,40 +1177,88 @@
      "sha256": "54bb38508efdd3162df2dddce7ce6b61adf12d5ad026b39ad6f66ff8b7b18d30"
     },
     {
-     "name": "idle-opponent-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/animations/idle/opponent/vyrame_idle_face.gif",
-     "bytes": 650948,
-     "sha256": "0fc4c951cfb5bb05a330360c01ecda63a34f685a37fa1c06a5de3086ba6fdf01"
+     "name": "idle-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_repos_face.webp",
+     "bytes": 909874,
+     "sha256": "71b0707c3ac3e0e40b720ea9c02ee262597b15853841ad37766c830d9be886aa"
     },
     {
-     "name": "idle-player-gif-v1.gif",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/animations/idle/player/vyrame_idle_dos.gif",
-     "bytes": 622075,
-     "sha256": "e9e45088e5f0a8f012b03a1efad5f08f1c7c737e4c8095adda24cef276ecad74"
+     "name": "idle-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_repos_dos.webp",
+     "bytes": 835082,
+     "sha256": "ffb1f74be3d441c299d39376b7fa30fd18f3a5b735605a9a756032c90f8d6ba3"
     },
     {
-     "name": "movement-opponent-12-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/animations/movement/opponent/atlases/creature_pourpre_movement_opponent_12_atlas.webp",
-     "bytes": 1883674,
-     "sha256": "fd13d6d332231215ca80ee3bf7c8c9fd58876ce29d6e7701506315d43035bd68"
+     "name": "ko-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_ko_face.webp",
+     "bytes": 566408,
+     "sha256": "497054b75bf8f006a4a46cf6c12422888a81ac0ae9b29bf072c59373ecf78c81"
     },
     {
-     "name": "movement-player-8-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/animations/movement/player/atlases/creature_pourpre_movement_player_8_atlas.webp",
-     "bytes": 911180,
-     "sha256": "966acc262d0ab4417a06fa257bf2ebdabb8f0b3f12d558c84d7b6cfb522ec626"
+     "name": "ko-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_ko_dos.webp",
+     "bytes": 532336,
+     "sha256": "287032e80eda4e8d84287bd593abff7e293426ef06700140981abea447d0f4c9"
     },
     {
-     "name": "opponent-01.png",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/runtime/creature_pourpre_face.png",
-     "bytes": 245952,
-     "sha256": "12dead9e8567f7d6c20d82c70ee6363664d2afc9d8cfbe474413688b00e2b4fe"
+     "name": "mise-en-boule-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_mise_en_boule_face.webp",
+     "bytes": 255994,
+     "sha256": "9871fe2c010a8283824eaccd989eac6402851049827775e4c98fa1b135bc7162"
     },
     {
-     "name": "player-01.png",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/creature_pourpre/runtime/creature_pourpre_dos.png",
-     "bytes": 224694,
-     "sha256": "a4bb3b1b922c73e702856faffc6eb9de2d417c2404a441c02a6fb6b855019ab0"
+     "name": "mise-en-boule-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_mise_en_boule_dos.webp",
+     "bytes": 246056,
+     "sha256": "10d946a019c58b11b809550adf62ae17386fb126894a10d6b48b4ef75c77eb10"
+    },
+    {
+     "name": "movement-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_deplacement_complet_face.webp",
+     "bytes": 1596526,
+     "sha256": "080c1cf767a19cb03f6b31a0ebbcd661c4a8e53d5d736af4b9d06cadbb58d569"
+    },
+    {
+     "name": "movement-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_deplacement_complet_dos.webp",
+     "bytes": 1563950,
+     "sha256": "21786db74b44dd28da6d3de61d6643886cb3eee2e687dc69f6573a220527745a"
+    },
+    {
+     "name": "opponent-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/pourpre/release-v9/model-opponent.webp",
+     "bytes": 180008,
+     "sha256": "99c3288872d7c16e9f4f125e4848745a137ec6c28cf107bee18fb0edf30ac329"
+    },
+    {
+     "name": "player-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/pourpre/release-v9/model-player.webp",
+     "bytes": 161068,
+     "sha256": "d431308c858cc264731c157b2f065891ced88f9156b04f09a670e64f01fa70a4"
+    },
+    {
+     "name": "roulade-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_roulade_face.webp",
+     "bytes": 407154,
+     "sha256": "d19e20b96a0ec4f111f0085aef1a103ddf0229f13c61bbeeed5e3b81820f175e"
+    },
+    {
+     "name": "roulade-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_roulade_dos.webp",
+     "bytes": 403050,
+     "sha256": "62b6c4676f6b22ce56a0b3d08476d42194389a627f4aa2676f80e3119326289c"
+    },
+    {
+     "name": "sortie-de-boule-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_sortie_de_boule_face.webp",
+     "bytes": 336572,
+     "sha256": "63018ebfd6077ae1dd62f8e2ebc28b67fa36a57aff86d844b89189e904bac320"
+    },
+    {
+     "name": "sortie-de-boule-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Vyrame_sortie_de_boule_dos.webp",
+     "bytes": 315576,
+     "sha256": "e3086e48b16051c657055f62388d5a939b396bd5ff18fae9c6b591fde9c59501"
     }
    ]
   },
@@ -1363,16 +1507,16 @@
    "slug": "cheval-de-feu",
    "files": [
     {
-     "name": "attack-opponent-5-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/cheval-de-feu/animations/attack-opponent.webp",
-     "bytes": 869896,
-     "sha256": "0aaf4e3d3de188bc29b0dc98181bcc03670937b24da1665e6d07cad481f3890d"
+     "name": "attack-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_attaque_face.webp",
+     "bytes": 1021706,
+     "sha256": "fc3962705367165ffb717dead93c32d8977cdec085dde75560ba55ccf98b8178"
     },
     {
-     "name": "attack-player-5-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/cheval-de-feu/animations/attack-player.webp",
-     "bytes": 1200490,
-     "sha256": "ef65fe7e672b8b2b2c3c0ce0cc72742cd5e7848971d3e99cedb08e1977d87bb1"
+     "name": "attack-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_attaque_dos.webp",
+     "bytes": 948060,
+     "sha256": "88e9f24f653aaf65b324deeaa8c7d934d7cb0cd311aaae5de1deda106c3068f7"
     },
     {
      "name": "icon-v1.png",
@@ -1381,40 +1525,52 @@
      "sha256": "9c9c76214b605e8542ecd327ba2dc8d20b6270f1e541e554d5e3ce2973ab1df4"
     },
     {
-     "name": "idle-opponent-gif-v1.webp",
-     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/cheval-de-feu/release-v8/idle-opponent.webp",
-     "bytes": 2688202,
-     "sha256": "e07adcbbf82f06e9b063f7239c938ffb6fe476e855dfdb8f479520752b0a4de4"
+     "name": "idle-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_repos_face.webp",
+     "bytes": 1105032,
+     "sha256": "4c482dfa13c8d846177bcd5903afc7edfe0de4941cc336988936496d3bfb66b8"
     },
     {
-     "name": "idle-player-gif-v1.webp",
-     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/cheval-de-feu/release-v8/idle-player.webp",
-     "bytes": 2599178,
-     "sha256": "3d061090ce6baf2f9d04b175eed9e4879dd3395406f37d36ca237cc54dc1c7f3"
+     "name": "idle-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_repos_dos.webp",
+     "bytes": 1065936,
+     "sha256": "d5ea953d768fa9e424e83bb5a71037ca458c4ed34cf7d182c7f27f144ad291e1"
     },
     {
-     "name": "movement-opponent-6-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/cheval-de-feu/animations/movement-opponent.webp",
-     "bytes": 1497050,
-     "sha256": "c47337b8e4c32dbaf9fb83f203584e5551fa8fd793b3c3172038f87ab5fab4f8"
+     "name": "ko-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_ko_face.webp",
+     "bytes": 592414,
+     "sha256": "1d6695de9b3f77a9bf2bf64b156766f1ba7e760ebfd19353258910cce6de2b18"
     },
     {
-     "name": "movement-player-7-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/cheval-de-feu/animations/movement-player.webp",
-     "bytes": 1458124,
-     "sha256": "f58ddce98487d1d85c26db63cbf5baa67a9898b67656dca61cdd5c9b8c4ad684"
+     "name": "ko-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_ko_dos.webp",
+     "bytes": 557664,
+     "sha256": "3add5d0097f1763c1d6f8017e92c1b5c8c6b1d05d778e1266ce00b6ebb083e06"
     },
     {
-     "name": "opponent-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/cheval-de-feu/runtime/face.webp",
-     "bytes": 206890,
-     "sha256": "5c6f58765b8f4d9578fafe9a0c8ebfcbfb1c1ae308042e6cfddfea9150572dd1"
+     "name": "movement-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_galop_face.webp",
+     "bytes": 601908,
+     "sha256": "cb52ac1f2c55f1dd0508346e6b0d29abe03cfa0ff9bc42c6145ed8d607f42c04"
     },
     {
-     "name": "player-v1.webp",
-     "url": "https://raw.githubusercontent.com/slyen4425-cloud/gensrpg_labo_combat_dynamique/089ad3255e6902ed54e9c76f388b9382c47dc9ee/assets/library/capture/creatures/cheval-de-feu/runtime/dos.webp",
-     "bytes": 192764,
-     "sha256": "95d5ebd4c1febd3772c65596e15b59ff52edb76b5b08c4e1ab662a859bbf8a81"
+     "name": "movement-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Polocendre_galop_dos.webp",
+     "bytes": 573940,
+     "sha256": "1a05e34c60e1382bb524d13f57803494c9ece77335c52ee522c71379d612abf0"
+    },
+    {
+     "name": "opponent-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/cheval-de-feu/release-v9/model-opponent.webp",
+     "bytes": 138902,
+     "sha256": "9d010b0e010461d5f38e526e494d92417b4ade522684aefbea28de14990b034e"
+    },
+    {
+     "name": "player-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/cheval-de-feu/release-v9/model-player.webp",
+     "bytes": 132080,
+     "sha256": "08d4b46e37f6bb8321ea1e7676e8a47c62aa93d6bade03cbea29ba520c764348"
     }
    ]
   },
@@ -2051,6 +2207,78 @@
      "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/gemmor/release-v1/model-player.webp",
      "bytes": 265922,
      "sha256": "29b9a2179868efdb9286c15569e86fdb5bfd9d6b8c6a5adc7ffa3d6c59f09e93"
+    }
+   ]
+  },
+  {
+   "name": "Grainou",
+   "slug": "heriplante",
+   "files": [
+    {
+     "name": "attack-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_attaque_face.webp",
+     "bytes": 752714,
+     "sha256": "6674cffd556fed661ed71d731b4f5a24ec0af8b3ec6787e78b5559d831fce549"
+    },
+    {
+     "name": "attack-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_attaque_dos.webp",
+     "bytes": 730658,
+     "sha256": "1ffaa840bebf66c347ec528f09e647ce7c3b77d30de8894cb92479ab619f2b57"
+    },
+    {
+     "name": "icon-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/heriplante/release-v1/icon-medallion.webp",
+     "bytes": 305348,
+     "sha256": "ca0674d149321cc832e3253be8eddd1e750c1b155046a9709f2152c21dbb952b"
+    },
+    {
+     "name": "idle-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_repos_face.webp",
+     "bytes": 970376,
+     "sha256": "8c629582f4d7bdeb75a0a40cd851594ab71d9463f04c6763290fc1f725a3d0b8"
+    },
+    {
+     "name": "idle-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_repos_dos.webp",
+     "bytes": 931976,
+     "sha256": "ba21077688127c27b680f432328c8c86e85996e856be28e18067d953c06f6dac"
+    },
+    {
+     "name": "ko-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_ko_face.webp",
+     "bytes": 615580,
+     "sha256": "bae33d80edaefcf632ca395a2f69d073ab28de7a1587040326ae074ec41fdf51"
+    },
+    {
+     "name": "ko-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_ko_dos.webp",
+     "bytes": 601704,
+     "sha256": "aa63f43c7704ef7807ed434be2ba95e812bdb64f39db29140edeea6bc523c95d"
+    },
+    {
+     "name": "movement-opponent-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_course_face.webp",
+     "bytes": 508046,
+     "sha256": "193d864911c8c63aabc52715f6ea4ea70df0145fddb7344d04f807b15f37931c"
+    },
+    {
+     "name": "movement-player-v2.webp",
+     "url": "https://github.com/slyen4425-cloud/GenSrpg_labo_combat_dynamique/releases/download/animations-refaites-v2/Grainou_course_dos.webp",
+     "bytes": 488036,
+     "sha256": "7d12671badfcf64f52bc8c2379415fc8cf0ccf1d0ee7be55e51592e7953e8f8b"
+    },
+    {
+     "name": "opponent-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/heriplante/release-v9/model-opponent.webp",
+     "bytes": 160374,
+     "sha256": "2b6ff6fd3edf314714835287613f1f4253dfb19a4a4ddced287f37c02ac8c6d7"
+    },
+    {
+     "name": "player-01.webp",
+     "url": "https://slyen4425-cloud.github.io/gensrpg-media/assets/library/capture/creatures/heriplante/release-v9/model-player.webp",
+     "bytes": 159162,
+     "sha256": "ac17dc1bfc36a4f476890472ec54175c6af2e80c3d5cfe9111e6f5309d5f47d3"
     }
    ]
   }
